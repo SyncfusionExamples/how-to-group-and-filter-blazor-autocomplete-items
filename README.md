@@ -4,7 +4,7 @@
 A comprehensive Blazor sample project demonstrating how to implement advanced AutoComplete functionality with filtering and grouping capabilities using Syncfusion components.
 
 ## Project Overview
-This project demonstrates best practices for implementing the Blazor AutoComplete component with grouping and filtering functionality using Syncfusion components.
+This project demonstrates best practices for implementing the [Blazor AutoComplete](https://www.syncfusion.com/blazor-components/blazor-autocomplete) component with grouping and filtering functionality using Syncfusion components.
 
 ## Features
 - **AutoComplete Grouping**: Organize items into categories
@@ -12,11 +12,33 @@ This project demonstrates best practices for implementing the Blazor AutoComplet
 - **Syncfusion Integration**: Leverages Syncfusion Blazor components
 - **Interactive Examples**: Fully functional demonstrations
 
-## Installation and Setup
-1. Checkout this project to a location on your disk
-2. Open the solution file in Visual Studio 2026 (.NET 10 SDK)
-3. Restore NuGet packages by rebuilding the solution
-4. Run the project
+## Prerequisites
+
+- Visual Studio 2026 or Visual Studio Code
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`GroupAndFilterItems.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
+
+```bash
+cd how-to-group-and-filter-blazor-autocomplete-items
+dotnet restore
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Usage
 The sample demonstrates:
