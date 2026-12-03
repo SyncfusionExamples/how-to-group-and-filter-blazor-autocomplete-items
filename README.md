@@ -54,5 +54,5 @@ Open the URL displayed in the terminal after the application starts.
 
 **Documentation**:
 
-- [AutoComplete Grouping](https://blazor.syncfusion.com/documentation/autocomplete/grouping)
-- [AutoComplete Filtering](https://blazor.syncfusion.com/documentation/autocomplete/filtering)
+- https://blazor.syncfusion.com/documentation/autocomplete/grouping
+- https://blazor.syncfusion.com/documentation/autocomplete/filtering
